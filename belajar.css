@@ -1,0 +1,88 @@
+.home{
+    height: 100%;
+    width: 100%;
+    background-image: url('gpr.png');
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+    position: relative;
+}
+.home .content{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.home .content h1{
+    text-shadow: 10px 10px 20px rgba(0, 0, 0, 0.5);
+    color: rgb(231, 6, 6);
+display: flex;
+    font-size: 500%;
+}
+
+/* navbarnav */
+
+.navbarnav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    text-shadow: 20px 20px 20px rgba(0, 0, 0, 0.5);
+}
+
+/* Animasi garis bawah navbar */
+.navbar-nav .nav-link {
+  position: relative;
+  transition: color 0.2s;
+}
+
+.navbar-nav .nav-link::after {
+  content: '';
+  display: block;
+  width: 0;
+  height: 1px;
+  background: turquoise;
+  transition: width 0.3s;
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  border-radius: 2px;
+}
+
+.navbar-nav .nav-link.active::after,
+.navbar-nav .nav-link:focus::after,
+.navbar-nav .nav-link:hover::after {
+  width: 100%;
+}
+
+.containermy-5{
+    background-color: rgb(231, 6, 6);
+    min-height: 100vh;
+    opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s, transform 0.7s;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.mesagge form{
+    background-color: rgb(231, 6, 6);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    min-height: 100vh;
+}
+
+.harga-box {
+  border: 2px solid #0b9d21;
+  padding: 8px 16px;
+  display: inline-block;
+  border-radius: 8px;
+  background-color: #2bf92e;
+  font-weight: bold;
+  margin-top: 10px;
+}
